@@ -1,0 +1,211 @@
+:root {
+  --primary-color: #0d6efd;
+  --secondary-color: #0b5ed7;
+  --dark-color: #102030;
+  --light-color: #f4f8fb;
+  --success-color: #198754;
+  --danger-color: #dc3545;
+  --card-radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--light-color);
+  color: var(--dark-color);
+}
+
+.login-page {
+  background: linear-gradient(135deg, #0d6efd, #003f88);
+}
+
+.wallet-logo {
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.wallet-card {
+  border: none;
+  border-radius: var(--card-radius);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+.wallet-navbar {
+  background-color: var(--dark-color);
+}
+
+.wallet-header {
+  background: linear-gradient(135deg, #0d6efd, #003f88);
+}
+
+.balance-text {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--primary-color);
+}
+
+.wallet-action-card {
+  border: none;
+  border-radius: var(--card-radius);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: var(--dark-color);
+}
+
+.wallet-action-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(16, 32, 48, 0.15);
+}
+
+.action-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background-color: rgba(13, 110, 253, 0.12);
+  color: var(--primary-color);
+  font-size: 2rem;
+  line-height: 56px;
+  font-weight: 700;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.transaction-item:last-child {
+  border-bottom: none;
+}
+
+.transaction-title {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.transaction-date {
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+
+.transaction-amount {
+  font-weight: 700;
+}
+
+.transaction-amount.positive {
+  color: var(--success-color);
+}
+
+.transaction-amount.negative {
+  color: var(--danger-color);
+}
+
+@media (max-width: 576px) {
+  .balance-text {
+    font-size: 2rem;
+  }
+
+  .transaction-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+.contact-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e9ecef;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  background-color: #ffffff;
+}
+
+.contact-name {
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.contact-account {
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+
+.contact-badge {
+  background-color: rgba(13, 110, 253, 0.12);
+  color: var(--primary-color);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.summary-number {
+  font-weight: 800;
+  color: var(--primary-color);
+  margin-bottom: 0;
+}
+
+.summary-number.positive {
+  color: var(--success-color);
+}
+
+.summary-number.negative {
+  color: var(--danger-color);
+}
+
+.table thead th {
+  color: #6c757d;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04rem;
+}
+
+.table tbody td {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.movement-description {
+  font-weight: 700;
+}
+
+.movement-date {
+  color: #6c757d;
+}
+
+.movement-positive {
+  color: var(--success-color);
+  font-weight: 700;
+}
+
+.movement-negative {
+  color: var(--danger-color);
+  font-weight: 700;
+}

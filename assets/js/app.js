@@ -330,11 +330,13 @@ function loadSendMoneyData() {
   contactsList.empty();
 
   contacts.forEach(function (contact) {
+    const contactAccount = contact.account || contact.email || "Sin cuenta registrada";
+
     contactsContainer.append(`
       <div class="contact-item">
         <div>
           <p class="contact-name">${contact.name}</p>
-          <p class="contact-account mb-0">${contact.account}</p>
+          <p class="contact-account mb-0">${contactAccount}</p>
         </div>
         <span class="contact-badge">Contacto</span>
       </div>
